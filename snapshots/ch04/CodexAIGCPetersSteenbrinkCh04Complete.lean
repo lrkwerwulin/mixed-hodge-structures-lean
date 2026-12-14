@@ -1,0 +1,15 @@
+import CodexAIGCPetersSteenbrinkCh04Sec04DivisorialLog
+import CodexAIGCPetersSteenbrinkCh04Sec01Complete
+import CodexAIGCPetersSteenbrinkCh04Sec02Statements
+import CodexAIGCPetersSteenbrinkCh04Sec03Statements
+import CodexAIGCPetersSteenbrinkCh04Sec04Statements
+import CodexAIGCPetersSteenbrinkCh04Sec05Statements
+import CodexAIGCPetersSteenbrinkCh04CompactKahlerFunctoriality
+import CodexAIGCPetersSteenbrinkCh04CompactificationMaps
+import CodexAIGCPetersSteenbrinkCh04HypersurfaceLogarithmic
+
+/-! Peters--Steenbrink, Mixed Hodge Structures, Chapter IV, sections 4.1--4.5.
+Statement formalization, not proof completion.
+See CodexAIGC.Ch04Work/Chapter04_StatementFormalization_Report.md for
+coverage, scope, official errata, independent source concerns and the
+actual compiler/axiom evidence. Substantial proof obligations use sorry. -/

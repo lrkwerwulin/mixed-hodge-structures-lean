@@ -1,0 +1,9 @@
+.lake/
+.replay/
+__pycache__/
+*.olean
+*.ilean
+*.ir
+*.log
+*.pyc
+.env

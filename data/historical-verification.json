@@ -1,0 +1,50 @@
+{
+  "ch01": {
+    "complete_source_match": 15,
+    "not_located": 4,
+    "partial_or_subscope": 16,
+    "complete_project_corrected": 5
+  },
+  "ch23": {
+    "zip_sha256": "493fb13580a43b121dd16ec7247ff4b682dbf31ebc7bae8f9722009d31875a01",
+    "zip_bytes": 5054106,
+    "archive_members": 4812,
+    "manifest_entries_verified": 4811,
+    "source_receipts_checked_as_archival_records": 1590,
+    "bundled_oleans": 0,
+    "indexed_numbered_entries": 86,
+    "entry_status_by_chapter": {
+      "2:reviewed_statement": 49,
+      "3:reviewed_statement": 36,
+      "3:withdrawn_by_authors": 1
+    },
+    "clause_bindings_by_chapter": {
+      "2": 108,
+      "3": 94
+    },
+    "distinct_resolved_declarations_in_archived_bindings": 607,
+    "referenced_propositions": 235,
+    "referenced_propositions_with_sorryAx": 162,
+    "semantic_equivalence_inferred_from_hash_check": false
+  },
+  "proofs": {
+    "explicit_proofs": 22,
+    "inline_arguments": 3,
+    "steps": 146,
+    "unique_bound_declarations": 210,
+    "new_modules": 14,
+    "new_proposition_declarations": 94,
+    "new_propositions_without_sorryAx": 9,
+    "new_propositions_with_sorryAx": 85,
+    "all_referenced_propositions": 182,
+    "all_referenced_propositions_with_sorryAx": 123,
+    "project_modules": 1628,
+    "book_modules": 134,
+    "exported_book_declarations": 1426,
+    "project_declarations_audited": 29256,
+    "previous_closure_modules_unchanged": 1590,
+    "incomplete_proof_decompositions": [
+      "2.38"
+    ]
+  }
+}

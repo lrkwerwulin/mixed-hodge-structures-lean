@@ -1,0 +1,11 @@
+import CodexAIGCPetersSteenbrinkCh03Complete
+import CodexAIGCPetersSteenbrinkCh03ProofDeligne
+import CodexAIGCPetersSteenbrinkCh03ProofSpectral
+import CodexAIGCPetersSteenbrinkCh03ProofMHC
+import CodexAIGCPetersSteenbrinkCh03ProofJacobian
+import CodexAIGCPetersSteenbrinkCh03ProofCarlson
+import CodexAIGCPetersSteenbrinkCh03ProofCone
+import CodexAIGCPetersSteenbrinkCh03ProofAbsolute
+
+/-! Proof-prose assertions for Chapter III, including the marking and
+absolute-Hom discussion. Deferred proofs remain visible to axiom auditing. -/

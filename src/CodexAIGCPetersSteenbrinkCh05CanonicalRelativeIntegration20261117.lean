@@ -1,0 +1,138 @@
+import CodexAIGCNativeGodementTotalDirectImageComparison
+import CodexAIGCPetersSteenbrinkCh05Sec03GeometricFilteredModel
+import CodexAIGCPetersSteenbrinkCh05Sec03GeometricCoefficientComparison
+import CodexAIGCPetersSteenbrinkCh05Sec03GeometricHodgeFaces
+import CodexAIGCPetersSteenbrinkCh05Sec03SmoothSingularMHS
+import CodexAIGCPetersSteenbrinkCh05Sec05EuclideanCompactificationMHSCoherence
+import CodexAIGCPetersSteenbrinkCh05Sec05EuclideanCompactificationCoherence
+import CodexAIGCPetersSteenbrinkCh05Sec05EuclideanCompactificationIndependence
+import CodexAIGCPetersSteenbrinkCh05Sec05ModificationHodgeEuler
+import CodexAIGCPetersSteenbrinkCh05Sec05RelativeSquareFunctoriality
+import CodexAIGCPetersSteenbrinkCh05Sec05AlgebraicRelativeSquares
+import CodexAIGCPetersSteenbrinkCh05Sec05CanonicalRelativeBoundary
+import CodexAIGCPetersSteenbrinkCh05Sec05CanonicalTripleSequence
+import CodexAIGCPetersSteenbrinkCh05Sec05CanonicalModificationMHS
+import CodexAIGCPetersSteenbrinkCh05Sec05CanonicalLocalizationSequence
+
+/-! Joint-import regression test and transitive kernel audit.
+A local `rfl` or absence of source-level sorry is not proof completeness:
+this probe prints every imported axiom needed by each listed declaration.
+-/
+#check CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.corollary_5_47_smooth
+#check CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.corollary_5_47_smooth_packed
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicAnalyticMap.analytic_eq_of_algebraic_eq
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicAnalyticMap.compose
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicRelativeSquare.analytic_comm
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicRelativeSquare.relativePullback
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicRelativeSquare.Observation549MHS
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.canonicalJComplex
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.canonicalIComplex
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.canonicalJStar
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.canonicalIStar
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.canonicalTripleBoundary
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.corollary_5_51_canonical_exact
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedTriple.Corollary551MHSGoal
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.canonicalAnalyticSquare
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.canonicalBettiMap
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.canonicalBettiMap_eq_square
+-- This checks the goal expression only; it is not an isomorphism proof.
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.CanonicalBettiMapIsIsoGoal
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.Proposition553MHSGoal
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedSupport.canonicalLocalizationBoundary
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedSupport.canonicalLocalizationExact
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedSupport.corollary_5_50_canonical_exact
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.AlgebraicClosedSupport.Corollary550MHSGoal
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.proposition_5_46_canonical_exact
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.RelativeSquares.Square.bettiMap_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.canonicalRelativeBoundary
+
+
+-- Selected transitive kernel checks for the 2026-11-20 continuation.
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.exists_refinementComparisonIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.compactSupportHodgeEuler_eq_of_mhs_comparison
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.SupportedCompactSupportHodgeData.euler_eq_of_common_refinement_mhs
+
+-- Selected transitive kernel checks for refinement coherence (2026-11-20).
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.canonicalBettiMap_identity
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.canonicalBettiMap_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.canonicalBettiMap_congr
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.modification_analytic_unique
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.refinementComparisonIso_refine
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.refinementComparisonIso_independent
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.exists_unique_refinementComparisonIso
+
+-- Selected transitive kernel checks for fixed-MHS coherence (2026-11-20).
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.specifiedMHSIso_unique
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.specifiedMHSIso_inv_linear
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.proposition553MHSGoal_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.ProperCompactificationModification.specifiedMHSIso_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.relativeWeightOccurs_iff_of_mhs_iso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.proposition554Goal_of_mhs_iso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.refinementMHSComparisonIso_hom_linear
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.refinementMHSComparisonIso_independent
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.exists_unique_refinementMHSComparisonIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec05.EuclideanCompactification.proposition554Goal_iff_of_common_refinement_mhs
+
+-- Selected dependencies of the rational singular/sheaf realization bridge (2026-11-20).
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.RationalSingularComparison.augmentationPlus_quasiIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.RationalSingularComparison.sheafificationUnitNat_quasiIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.RationalSingularComparison.sheafificationUnit_quasiIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.RationalSingularComparison.sheafTerm_globalSectionsAcyclic
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.RationalSingularComparison.comparisonIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.RationalSingularComparison.comparisonIso_naturality
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.euclidean_metrizable
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.euclidean_locallyContractible
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.EuclideanAnalytification.singularBetti_finiteDimensional
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.SmoothSingularMHS.absoluteMixed
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.SmoothSingularMHS.comparisonMHSIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.SmoothSingularMHS.pullback_linear
+
+-- Current geometric native and Hodge-face batch; selected axiom dependencies.
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.SemiSimplicialLogPair.ambientFace_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.logFace_augmentation
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.openFace_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.mappedDirectImageIso_hom_f
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.nativeFace
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.nativeFace_id
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.nativeFace_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.nativeCochains
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.LogPairLevel.pushforwardHodgeInclusion_isIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.exists_unique_hodgeFace
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.hodgeFace_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.hodgeInclude
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.hodgeAntitone_agrees
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.hodgeAntitone_trans
+
+-- Current actual Godement/source/rational faces and coefficient comparison.
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.degreeZeroAdjoint_projection
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.degreeZeroMap_augmentation
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.quotientMap_projection
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.resolutionMap_f_zero
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.resolutionMap_augmentation
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.resolutionMap_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.logOpenSquare
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.LogPairLevel.rationalGodementIso
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.coefficientFace
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.coefficientFace_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.LogPairLevel.coefficientComparison_firstComparison
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.coefficientFace_changeCoefficients
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.integralRationalComparison
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.rationalComplexGodementComparison
+
+-- Current total Godement comparison and geometrically anchored shifted-W model.
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.integerResolutionMap_f
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.totalDegreeMap_inclusion
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.totalDegreeMap_unique
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.totalDegreeMap_comm
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.totalMap_augmentation
+#print axioms CodexAIGC.MixedHodge.NativeGodement.DirectImageComparison.totalMap_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.semiSimplex_len_le
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.LogPairLevel.shiftedWeight_canonicalCondition
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.LogPairLevel.exists_weightLift
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.weightFace_unique
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.weightFace_comp
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.weightInclude
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.weightMonotone_agrees
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.weightMonotone_trans
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.filteredModel
+#print axioms CodexAIGC.MixedHodge.PetersSteenbrink.Ch05.Sec03.GeometricLogFaces.definition_5_32_geometric_filters_exists

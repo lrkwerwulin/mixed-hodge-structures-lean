@@ -1,0 +1,15 @@
+import CodexAIGCPetersSteenbrinkCh01HodgeStatements
+import CodexAIGCPetersSteenbrinkCh01KahlerStatements
+import CodexAIGCPetersSteenbrinkCh01PrimitiveStatements
+import CodexAIGCPetersSteenbrinkCh01FunctorialStatements
+import CodexAIGCPetersSteenbrinkCh01IntegralStatements
+import CodexAIGCPetersSteenbrinkCh01BundleStatements
+import CodexAIGCPetersSteenbrinkCh01UnitaryStatements
+import CodexAIGCPetersSteenbrinkCh01BarthStatements
+import CodexAIGCPetersSteenbrinkCh01HodgeRiemannStatements
+
+/-! Chapter 1 statement entry. Definitions named statement_* are Prop
+targets, not axioms or assertions of completed proofs. The separate
+theorem_* exports retain their recorded Voisin analysis dependencies.
+Per-source coverage and remaining specialization obligations are recorded
+in CodexAIGC.Ch01Work/CodexAIGC.Ch01.StatementCoverage.json. -/

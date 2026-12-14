@@ -1,0 +1,2795 @@
+[
+  {
+    "number": "2.4",
+    "step": "2.4.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCRealPureMorphisms",
+        "qualified_name": "CodexAIGC.MixedHodge.RealPureHodgeMorphism.preserves_conj_step",
+        "source_line": 53,
+        "source_sha256": "8b4f72362bc528715e3baf52548585c10b35864a4dc84a22bb006f33d2c60baf",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCRealPureMorphisms.lean"
+      },
+      {
+        "module": "CodexAIGCRealPureMorphisms",
+        "qualified_name": "CodexAIGC.MixedHodge.RealPureHodgeMorphism.component_map_le",
+        "source_line": 71,
+        "source_sha256": "8b4f72362bc528715e3baf52548585c10b35864a4dc84a22bb006f33d2c60baf",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCRealPureMorphisms.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.4",
+    "step": "2.4.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCCoefficientPureCriterion",
+        "qualified_name": "CodexAIGC.MixedHodge.CoefficientHodgeMorphism.preserves_real_hodge_iff_components",
+        "source_line": 35,
+        "source_sha256": "368de278efe9f149454c26440d0becc2ddaaa691035c3d20fb5ed0894afae6bb",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCCoefficientPureCriterion.lean"
+      },
+      {
+        "module": "CodexAIGCCoefficientPureCriterion",
+        "qualified_name": "CodexAIGC.MixedHodge.CoefficientHodgeMorphism.preserves_hodge_iff_real",
+        "source_line": 59,
+        "source_sha256": "368de278efe9f149454c26440d0becc2ddaaa691035c3d20fb5ed0894afae6bb",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCCoefficientPureCriterion.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.4",
+    "step": "2.4.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_4_conjugate",
+        "source_line": 68,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.4",
+    "step": "2.4.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_4_component",
+        "source_line": 76,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.12",
+    "step": "2.12.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldRestrictedPolarizations",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.restrictedForm_weil",
+        "source_line": 27,
+        "source_sha256": "666e3ee8be1afa6b7e46c17c88b7972f5b31cec5026c81bc5bacb5b5d1cc617a",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldRestrictedPolarizations.lean"
+      },
+      {
+        "module": "CodexAIGCFieldRestrictedPolarizations",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.restrictedForm_positive",
+        "source_line": 37,
+        "source_sha256": "666e3ee8be1afa6b7e46c17c88b7972f5b31cec5026c81bc5bacb5b5d1cc617a",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldRestrictedPolarizations.lean"
+      },
+      {
+        "module": "CodexAIGCFieldRestrictedPolarizations",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.restrictedForm_bijective",
+        "source_line": 82,
+        "source_sha256": "666e3ee8be1afa6b7e46c17c88b7972f5b31cec5026c81bc5bacb5b5d1cc617a",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldRestrictedPolarizations.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.12",
+    "step": "2.12.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldRestrictedPolarizations",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.restrictedForm_hodge_orthogonal",
+        "source_line": 111,
+        "source_sha256": "666e3ee8be1afa6b7e46c17c88b7972f5b31cec5026c81bc5bacb5b5d1cc617a",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldRestrictedPolarizations.lean"
+      },
+      {
+        "module": "CodexAIGCFieldRestrictedPolarizations",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.restrict",
+        "source_line": 139,
+        "source_sha256": "666e3ee8be1afa6b7e46c17c88b7972f5b31cec5026c81bc5bacb5b5d1cc617a",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldRestrictedPolarizations.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.12",
+    "step": "2.12.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldPolarizedOrthogonalDirectSum",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.orthogonalDirectSumHodgeEquiv",
+        "source_line": 24,
+        "source_sha256": "47b78f7ba92242c46ba8f6d98cec8a9134d5c3dae3aadb564ffdcc403dd6bf8b",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldPolarizedOrthogonalDirectSum.lean"
+      },
+      {
+        "module": "CodexAIGCFieldPolarizedOrthogonalDirectSum",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldPolarization.orthogonalDirectSum_form",
+        "source_line": 30,
+        "source_sha256": "47b78f7ba92242c46ba8f6d98cec8a9134d5c3dae3aadb564ffdcc403dd6bf8b",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldPolarizedOrthogonalDirectSum.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.15",
+    "step": "2.15.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02MumfordTate",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.theorem_2_15_norm_extended",
+        "source_line": 270,
+        "source_sha256": "77c3e46531e84de8d0fc811d0b20fd76413072d5bc35f2e10cc84e6a9221ac25",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02MumfordTate.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02MumfordTate",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.theorem_2_15_hodge_group",
+        "source_line": 282,
+        "source_sha256": "77c3e46531e84de8d0fc811d0b20fd76413072d5bc35f2e10cc84e6a9221ac25",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02MumfordTate.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.15",
+    "step": "2.15.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_15_character_norm",
+        "source_line": 87,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.15",
+    "step": "2.15.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_15_character_extension",
+        "source_line": 97,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.17",
+    "step": "2.17.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02MumfordTate",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.lemma_2_17",
+        "source_line": 149,
+        "source_sha256": "77c3e46531e84de8d0fc811d0b20fd76413072d5bc35f2e10cc84e6a9221ac25",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02MumfordTate.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.17",
+    "step": "2.17.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_17_chevalley",
+        "source_line": 40,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.17",
+    "step": "2.17.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_17_tensor_embedding",
+        "source_line": 57,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.17",
+    "step": "2.17.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_17_projector",
+        "source_line": 64,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.17",
+    "step": "2.17.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_17_character_twist",
+        "source_line": 76,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.18",
+    "step": "2.18.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02MumfordTate",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.mixedTensorHodgeComponent",
+        "source_line": 294,
+        "source_sha256": "77c3e46531e84de8d0fc811d0b20fd76413072d5bc35f2e10cc84e6a9221ac25",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02MumfordTate.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02MumfordTate",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.observation_2_18",
+        "source_line": 313,
+        "source_sha256": "77c3e46531e84de8d0fc811d0b20fd76413072d5bc35f2e10cc84e6a9221ac25",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02MumfordTate.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.18",
+    "step": "2.18.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_18_subspace_stabilizer",
+        "source_line": 102,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.18",
+    "step": "2.18.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_18_restricted_structure",
+        "source_line": 106,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCWeilOperator",
+        "qualified_name": "CodexAIGC.MixedHodge.PureHodgeStructure.weilOperator_squared",
+        "source_line": 69,
+        "source_sha256": "29ef298e93c8c713e35529251012782c9fd6bda8285f26bfae14f21cdcf241dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCWeilOperator.lean"
+      },
+      {
+        "module": "CodexAIGCWeilOperator",
+        "qualified_name": "CodexAIGC.MixedHodge.PureHodgeStructure.weilOperator_conjugation",
+        "source_line": 116,
+        "source_sha256": "29ef298e93c8c713e35529251012782c9fd6bda8285f26bfae14f21cdcf241dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCWeilOperator.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_weil_convention",
+        "source_line": 120,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_involution",
+        "source_line": 126,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_form_invariant",
+        "source_line": 136,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_hermitian_invariant",
+        "source_line": 140,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_compact",
+        "source_line": 144,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_density",
+        "source_line": 149,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_invariant_complements",
+        "source_line": 153,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P09",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_hodge_reductive",
+        "source_line": 158,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.19",
+    "step": "2.19.P10",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGroups",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Groups.p2_19_central_extension",
+        "source_line": 161,
+        "source_sha256": "98002a5c21feef0b1810d724d715c2cc41f8da2cff317eeb8ee370551a7caa3b",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGroups.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.truncationToHolomorphicForms",
+        "source_line": 47,
+        "source_sha256": "14d2558d5b9efc8f95fcff958a030d730894f85a5e2b0c3f13a6ce23b1d6018c",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.truncationToCohomologyGrade",
+        "source_line": 68,
+        "source_sha256": "14d2558d5b9efc8f95fcff958a030d730894f85a5e2b0c3f13a6ce23b1d6018c",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.proposition_2_27_graded",
+        "source_line": 78,
+        "source_sha256": "14d2558d5b9efc8f95fcff958a030d730894f85a5e2b0c3f13a6ce23b1d6018c",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02KahlerHodgeStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.proposition_2_22_degenerates",
+        "source_line": 17,
+        "source_sha256": "cdf0b0e6e688deb6320736e05a7506cc9c241da70bffd38ae44f760c20eb5b9a",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02KahlerHodgeStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02KahlerHodgeStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.proposition_2_22_realPure",
+        "source_line": 22,
+        "source_sha256": "cdf0b0e6e688deb6320736e05a7506cc9c241da70bffd38ae44f760c20eb5b9a",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02KahlerHodgeStatements.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofDimensions",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Dimensions.p2_22_dimension_degeneration",
+        "source_line": 13,
+        "source_sha256": "898997ecd4bb8ecf6fcc3cb72eddf96170d18372bf8de17679e9dc149d2c4016",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofDimensions.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofDimensions",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Dimensions.p2_22_E1_dolbeault",
+        "source_line": 25,
+        "source_sha256": "898997ecd4bb8ecf6fcc3cb72eddf96170d18372bf8de17679e9dc149d2c4016",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofDimensions.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofDimensions",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Dimensions.p2_22_E1_support",
+        "source_line": 29,
+        "source_sha256": "898997ecd4bb8ecf6fcc3cb72eddf96170d18372bf8de17679e9dc149d2c4016",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofDimensions.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofDimensions",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Dimensions.p2_22_dimension_identity",
+        "source_line": 33,
+        "source_sha256": "898997ecd4bb8ecf6fcc3cb72eddf96170d18372bf8de17679e9dc149d2c4016",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofDimensions.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofDimensions",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Dimensions.p2_22_page_finite",
+        "source_line": 39,
+        "source_sha256": "898997ecd4bb8ecf6fcc3cb72eddf96170d18372bf8de17679e9dc149d2c4016",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofDimensions.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.22",
+    "step": "2.22.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_22_truncation",
+        "source_line": 98,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.27",
+    "step": "2.27.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.proposition_2_27_bettiNumber",
+        "source_line": 91,
+        "source_sha256": "14d2558d5b9efc8f95fcff958a030d730894f85a5e2b0c3f13a6ce23b1d6018c",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.componentToCohomologyGrade",
+        "source_line": 113,
+        "source_sha256": "14d2558d5b9efc8f95fcff958a030d730894f85a5e2b0c3f13a6ce23b1d6018c",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.proposition_2_27_component",
+        "source_line": 127,
+        "source_sha256": "14d2558d5b9efc8f95fcff958a030d730894f85a5e2b0c3f13a6ce23b1d6018c",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02DeRhamDegeneration.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.27",
+    "step": "2.27.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_27_opposed_from_dimensions",
+        "source_line": 84,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.27",
+    "step": "2.27.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_27_filtration_dimension",
+        "source_line": 108,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.27",
+    "step": "2.27.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_27_serre_dimensions",
+        "source_line": 117,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.27",
+    "step": "2.27.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.p2_27_complementary_tail",
+        "source_line": 125,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCGenericSpectralMaps",
+        "qualified_name": "CodexAIGC.MixedHodge.WeightedCochainComplex.Map.spectralMap_differential",
+        "source_line": 62,
+        "source_sha256": "2a4bccd7a9051c547ffb5ffe395f0f4cfc53a0371809e45640aff5c3bf7e6c86",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGenericSpectralMaps.lean"
+      },
+      {
+        "module": "CodexAIGCGenericSpectralMaps",
+        "qualified_name": "CodexAIGC.MixedHodge.WeightedCochainComplex.Map.nextPageEquiv_natural",
+        "source_line": 107,
+        "source_sha256": "2a4bccd7a9051c547ffb5ffe395f0f4cfc53a0371809e45640aff5c3bf7e6c86",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGenericSpectralMaps.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofDimensions",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Dimensions.p2_29_page_injective",
+        "source_line": 43,
+        "source_sha256": "898997ecd4bb8ecf6fcc3cb72eddf96170d18372bf8de17679e9dc149d2c4016",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofDimensions.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_29_real_kahler_class",
+        "source_line": 32,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_29_trace_factor",
+        "source_line": 46,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_29_normalized_transfer",
+        "source_line": 58,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_29_filtered_pullback",
+        "source_line": 68,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.injective_of_scalar_retraction",
+        "source_line": 22,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.injective_of_pairing",
+        "source_line": 37,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.29",
+    "step": "2.29.P09",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.disjoint_of_injective_map",
+        "source_line": 51,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02AnalyticSupports",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.analyticSupportTermCohomology_vanishing",
+        "source_line": 87,
+        "source_sha256": "91dd0359b3bb398123ae20346c574ffef38d300111cb6a759cf87bb8ce048d4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02AnalyticSupports.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02AnalyticSupports",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.corollary_2_40_analytic",
+        "source_line": 95,
+        "source_sha256": "91dd0359b3bb398123ae20346c574ffef38d300111cb6a759cf87bb8ce048d4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02AnalyticSupports.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02RefinedThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.refinedThom_diagram",
+        "source_line": 65,
+        "source_sha256": "88aef70d22c19fca178fee08f66af1716840535100cbc7182c79acd67d259c65",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02RefinedThom.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02RefinedThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.integralThomComplexImage",
+        "source_line": 82,
+        "source_sha256": "88aef70d22c19fca178fee08f66af1716840535100cbc7182c79acd67d259c65",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02RefinedThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02OrientedThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.TransverseThomCube",
+        "source_line": 35,
+        "source_sha256": "9683127b2eb3f7f9ec370c7f44ce16492db57a7c5de5f1cd98886f7e64f17ec3",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02OrientedThom.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02OrientedThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.thomCubeEvaluation",
+        "source_line": 86,
+        "source_sha256": "9683127b2eb3f7f9ec370c7f44ce16492db57a7c5de5f1cd98886f7e64f17ec3",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02OrientedThom.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02OrientedThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.IsOrientedIntegralThom",
+        "source_line": 90,
+        "source_sha256": "9683127b2eb3f7f9ec370c7f44ce16492db57a7c5de5f1cd98886f7e64f17ec3",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02OrientedThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_augmented_d_squared",
+        "source_line": 29,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_top_cech_closed",
+        "source_line": 38,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_relative_coboundary",
+        "source_line": 45,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_dlog_closed",
+        "source_line": 60,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_dlog_naturality",
+        "source_line": 63,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P09",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_projection_injective",
+        "source_line": 89,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P10",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_lift_iff_closed",
+        "source_line": 92,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P11",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_projection_range",
+        "source_line": 99,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P12",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_one_residue",
+        "source_line": 112,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.38",
+    "step": "2.38.P13",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofThom",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Thom.p2_38_product_residue",
+        "source_line": 115,
+        "source_sha256": "b3a934ce3a30dfcb2ce77dfd6eed723e48628f41031e67b0f362b747e7ffe1e5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofThom.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.39",
+    "step": "2.39.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02AnalyticSupports",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.lemma_2_39_vanishing",
+        "source_line": 70,
+        "source_sha256": "91dd0359b3bb398123ae20346c574ffef38d300111cb6a759cf87bb8ce048d4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02AnalyticSupports.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.39",
+    "step": "2.39.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02LocalCohomology",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.localCohomologyLowestDegree",
+        "source_line": 52,
+        "source_sha256": "dbc4227adb8c02cca9915fd601041e54014c6efcdf82767d71b4caebcc829a8f",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02LocalCohomology.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02QuotientHodgeFiltration",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.VRegularLocus.filteredReflexiveDeRham",
+        "source_line": 38,
+        "source_sha256": "8bf521a4303f3cd2fc4e67b54d5b93b2d1a438b81cbc1f6354c81927266511f6",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02QuotientHodgeFiltration.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02QuotientDuality",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.corollary_2_48",
+        "source_line": 110,
+        "source_sha256": "ac33b94bf908db94a0802feb50e601b68f98846228ca76d83236af0f89ddfdee",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02QuotientDuality.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_43_resolution_compact",
+        "source_line": 77,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_43_forms_comparison",
+        "source_line": 82,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_43_filtered_pullback",
+        "source_line": 90,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.injective_of_scalar_retraction",
+        "source_line": 22,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.injective_of_pairing",
+        "source_line": 37,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.43",
+    "step": "2.43.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofLinear",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.disjoint_of_injective_map",
+        "source_line": 51,
+        "source_sha256": "9beb2a3150cf81f809aca5aaf7524258b383f8ece3074dacd90ed428eaf434b8",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofLinear.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.46",
+    "step": "2.46.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02QuotientForms",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.QuotientDomainRealization.invariantFormPresheaf",
+        "source_line": 117,
+        "source_sha256": "fd2c2ca7100be4cce3062bd3a801fac95373f9a83440c50600786217cca0e646",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02QuotientForms.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02QuotientForms",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.QuotientDomainRealization.invariantDeRham",
+        "source_line": 134,
+        "source_sha256": "fd2c2ca7100be4cce3062bd3a801fac95373f9a83440c50600786217cca0e646",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02QuotientForms.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02QuotientForms",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.lemma_2_46_quotientForms",
+        "source_line": 163,
+        "source_sha256": "fd2c2ca7100be4cce3062bd3a801fac95373f9a83440c50600786217cca0e646",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02QuotientForms.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02QuotientForms",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Ch02.lemma_2_46_constantResolution",
+        "source_line": 170,
+        "source_sha256": "fd2c2ca7100be4cce3062bd3a801fac95373f9a83440c50600786217cca0e646",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh02QuotientForms.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.46",
+    "step": "2.46.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_46_hartogs",
+        "source_line": 105,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.46",
+    "step": "2.46.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_46_reynolds",
+        "source_line": 125,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.46",
+    "step": "2.46.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_46_invariants_exact",
+        "source_line": 135,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "2.46",
+    "step": "2.46.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh02ProofGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch02.Geometry.p2_46_ramification_character",
+        "source_line": 144,
+        "source_sha256": "b2a942c5643540af6307f68e1c81978335347f245797d97774b97cc7ee80c1c6",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh02ProofGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.4",
+    "step": "3.4.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weightProjection_conjugation",
+        "source_line": 34,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weightProjection_mem_hodge",
+        "source_line": 69,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weightProjection_mem_conj_hodge",
+        "source_line": 74,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weight_reduction",
+        "source_line": 83,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.4",
+    "step": "3.4.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneLower_le_predecessor",
+        "source_line": 114,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneEnvelope_predecessor_le",
+        "source_line": 163,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligne_predecessor_reduction",
+        "source_line": 180,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligne_kernel_shift",
+        "source_line": 217,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligne_kernel_vector_eq_zero",
+        "source_line": 232,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.4",
+    "step": "3.4.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneComponent_disjoint_predecessor",
+        "source_line": 257,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneProjection_injective",
+        "source_line": 265,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.4",
+    "step": "3.4.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weight_step_le_hodge_conj_predecessor",
+        "source_line": 296,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weight_lower_le_hodge_deligneLower",
+        "source_line": 344,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weight_lower_le_restricted_hodge_deligneLower",
+        "source_line": 378,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.weight_predecessor_le_hodge_envelope",
+        "source_line": 394,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneProjection_surjective",
+        "source_line": 415,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneProjectionEquiv",
+        "source_line": 456,
+        "source_sha256": "0045aca9a65ebdd65cd481c7c052035b5fb3f397bff249afcc861f8fc2105f4d",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneProjection.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.4",
+    "step": "3.4.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCFieldDeligneDecomposition",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligneComponents_isInternal",
+        "source_line": 245,
+        "source_sha256": "7d06a57c0d31fb745460bf53c733268df135fd8446429a545936abc76c13c9a6",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneDecomposition.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneDecomposition",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligne_weight_eq_iSup",
+        "source_line": 197,
+        "source_sha256": "7d06a57c0d31fb745460bf53c733268df135fd8446429a545936abc76c13c9a6",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneDecomposition.lean"
+      },
+      {
+        "module": "CodexAIGCFieldDeligneDecomposition",
+        "qualified_name": "CodexAIGC.MixedHodge.FieldMixedHodgeStructure.deligne_hodge_eq_iSup",
+        "source_line": 351,
+        "source_sha256": "7d06a57c0d31fb745460bf53c733268df135fd8446429a545936abc76c13c9a6",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFieldDeligneDecomposition.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.10",
+    "step": "3.10.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofDeligne",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Deligne.p3_10_weight_exact",
+        "source_line": 34,
+        "source_sha256": "1522839e0d47cd693e107db24f66409aefdff3bc649704b00538ccc49fccf848",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofDeligne.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.10",
+    "step": "3.10.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofDeligne",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Deligne.p3_10_graded_F_strict",
+        "source_line": 40,
+        "source_sha256": "1522839e0d47cd693e107db24f66409aefdff3bc649704b00538ccc49fccf848",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofDeligne.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.10",
+    "step": "3.10.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofDeligne",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Deligne.p3_10_pure_extension",
+        "source_line": 50,
+        "source_sha256": "1522839e0d47cd693e107db24f66409aefdff3bc649704b00538ccc49fccf848",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofDeligne.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.11",
+    "step": "3.11.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.lemma_3_11_1",
+        "source_line": 139,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.lemma_3_11_2",
+        "source_line": 144,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.11",
+    "step": "3.11.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.exists_stablePageComparison",
+        "source_line": 190,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.lemma_3_11_3",
+        "source_line": 203,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.11",
+    "step": "3.11.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_11_direct_differential",
+        "source_line": 22,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.11",
+    "step": "3.11.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_11_dual_differential",
+        "source_line": 26,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.11",
+    "step": "3.11.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_11_successor_sandwich",
+        "source_line": 32,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.theorem_3_12_1",
+        "source_line": 154,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.theorem_3_12_2",
+        "source_line": 212,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.theorem_3_12_3_gradedPages",
+        "source_line": 257,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_02.AbelianPages.BifilteredCochain.theorem_3_12_3_F_degenerates",
+        "source_line": 230,
+        "source_sha256": "f785750374f7a6911afd9206204884729277be46c3dc5805504c8f192cab3382",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec02AbelianPages.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_12_subcomplex_naturality",
+        "source_line": 38,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_12_quotient_naturality",
+        "source_line": 42,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_12_induction",
+        "source_line": 46,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_12_boundary_intersection",
+        "source_line": 54,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_12_cohomology_exact",
+        "source_line": 64,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.12",
+    "step": "3.12.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofSpectral",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Spectral.p3_12_cochain_strict",
+        "source_line": 70,
+        "source_sha256": "5d3ef0bafe2e92fc8369f915c1bea555d56f06a670d6a1c5d6dcc8d7c4c7c1dd",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofSpectral.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedEOnePure",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.eOneHodge",
+        "source_line": 17,
+        "source_sha256": "e17bd6998e87d9179173a3c66ad8daaf81ecda295b1e8ac1778f98d2b8737320",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedEOnePure.lean"
+      },
+      {
+        "module": "CodexAIGCGeneralMixedEOnePure",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.eOneHodge_isWeight",
+        "source_line": 28,
+        "source_sha256": "e17bd6998e87d9179173a3c66ad8daaf81ecda295b1e8ac1778f98d2b8737320",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedEOnePure.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedEOnePureDifferential",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.eOneDifferentialHodgeMorphism",
+        "source_line": 18,
+        "source_sha256": "1437a7a84c61f344eca7f845916bd70fb0c571a02cb48c4e6c104dedc81fc215",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedEOnePureDifferential.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedEOneStrictness",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.eOneDifferential_native_strict",
+        "source_line": 15,
+        "source_sha256": "5e2df42028c6e2f986adbc9146e0d68d2c580d4fdb4082106fa17c492898332a",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedEOneStrictness.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedETwoPure",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.eTwoHodge",
+        "source_line": 27,
+        "source_sha256": "0914d2f26043e827162c98246b523fed50ae0f557a3e13c458708db728121a96",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedETwoPure.lean"
+      },
+      {
+        "module": "CodexAIGCGeneralMixedETwoPure",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.eTwoHodge_isWeight",
+        "source_line": 45,
+        "source_sha256": "0914d2f26043e827162c98246b523fed50ae0f557a3e13c458708db728121a96",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedETwoPure.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedNativeFStrictness",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.nativeDifferentialStrict",
+        "source_line": 19,
+        "source_sha256": "7a7f24377fb58f291055c3b0ed9f1ea5667710d70a386f5aa51d72669cb88465",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedNativeFStrictness.lean"
+      },
+      {
+        "module": "CodexAIGCGeneralMixedNativeFStrictness",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.nativeFSpectralDifferential_eq_zero",
+        "source_line": 25,
+        "source_sha256": "7a7f24377fb58f291055c3b0ed9f1ea5667710d70a386f5aa51d72669cb88465",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedNativeFStrictness.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedOriginalCohomology",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.cohomologyMixed",
+        "source_line": 12,
+        "source_sha256": "898e5d99a940bc473045e53e3a45ac5c51a93568596b287ba788ba85584c4951",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedOriginalCohomology.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCGeneralMixedOriginalCohomologyFiltrations",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.cohomologyMixed_native_hodge_step",
+        "source_line": 21,
+        "source_sha256": "06b9d08c7d655ce5e4dd378bb24972d18ba9d2c1c31e2d33ccb71574d118ec57",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedOriginalCohomologyFiltrations.lean"
+      },
+      {
+        "module": "CodexAIGCGeneralMixedOriginalCohomologyFiltrations",
+        "qualified_name": "CodexAIGC.MixedHodge.GeneralCoefficientMixedHodgeComplex.cohomologyMixed_weight_step",
+        "source_line": 31,
+        "source_sha256": "06b9d08c7d655ce5e4dd378bb24972d18ba9d2c1c31e2d33ccb71574d118ec57",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCGeneralMixedOriginalCohomologyFiltrations.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofMHC",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.MHC.p3_18_E1_euler",
+        "source_line": 47,
+        "source_sha256": "169c607bac68bfafc00cf9d37871322a58e666bd459f1ba01505dea911944b00",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofMHC.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P09",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofMHC",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.MHC.p3_18_d1_euler",
+        "source_line": 52,
+        "source_sha256": "169c607bac68bfafc00cf9d37871322a58e666bd459f1ba01505dea911944b00",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofMHC.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P10",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofMHC",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.MHC.p3_18_E2_weight_class",
+        "source_line": 56,
+        "source_sha256": "169c607bac68bfafc00cf9d37871322a58e666bd459f1ba01505dea911944b00",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofMHC.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.18",
+    "step": "3.18.P11",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofMHC",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.MHC.p3_18_weight_reindex",
+        "source_line": 60,
+        "source_sha256": "169c607bac68bfafc00cf9d37871322a58e666bd459f1ba01505dea911944b00",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofMHC.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCFilteredMixedCone",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.coneCoordinates_d",
+        "source_line": 63,
+        "source_sha256": "59cba8db608aeaf0d5f05869f8832e53c22359d92b13d38bc9453e5681ca7497",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFilteredMixedCone.lean"
+      },
+      {
+        "module": "CodexAIGCFilteredMixedCone",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.coneComplexCoordinates_d",
+        "source_line": 86,
+        "source_sha256": "59cba8db608aeaf0d5f05869f8832e53c22359d92b13d38bc9453e5681ca7497",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFilteredMixedCone.lean"
+      },
+      {
+        "module": "CodexAIGCFilteredMixedCone",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.coneWeight",
+        "source_line": 103,
+        "source_sha256": "59cba8db608aeaf0d5f05869f8832e53c22359d92b13d38bc9453e5681ca7497",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFilteredMixedCone.lean"
+      },
+      {
+        "module": "CodexAIGCFilteredMixedCone",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.coneHodge",
+        "source_line": 128,
+        "source_sha256": "59cba8db608aeaf0d5f05869f8832e53c22359d92b13d38bc9453e5681ca7497",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCFilteredMixedCone.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCMixedConeGraded",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.mixedConeGradedEquiv_d",
+        "source_line": 69,
+        "source_sha256": "660111a0dd03a7fc75dbac09e926352c8f0168b2380aa17c560d69ba9d104d9d",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCMixedConeGraded.lean"
+      },
+      {
+        "module": "CodexAIGCMixedConeGraded",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.mixedConeGradedIso",
+        "source_line": 152,
+        "source_sha256": "660111a0dd03a7fc75dbac09e926352c8f0168b2380aa17c560d69ba9d104d9d",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCMixedConeGraded.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCNormalizedMixedCone",
+        "qualified_name": "CodexAIGC.MixedHodge.FilteredRationalCochainComplex.mixedConeGradedHodgeIso",
+        "source_line": 31,
+        "source_sha256": "ac5370a0b2ebabd456eaa3cc973614a4a196746f7ecbbe1cb1dc1905a0cc6215",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCNormalizedMixedCone.lean"
+      },
+      {
+        "module": "CodexAIGCNormalizedMixedCone",
+        "qualified_name": "CodexAIGC.MixedHodge.NormalizedRationalMixedHodgeComplex.mixedConeGraded_isRationalHodgeComplex",
+        "source_line": 50,
+        "source_sha256": "ac5370a0b2ebabd456eaa3cc973614a4a196746f7ecbbe1cb1dc1905a0cc6215",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCNormalizedMixedCone.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec04ConeHomotopy",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_04.exists_coneComparisonFromHomotopy",
+        "source_line": 23,
+        "source_sha256": "5ac78ec4c9e9c2c1bbc06170fdf46fe420e19b221ab8d0fa497d65fb56d15cda",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec04ConeHomotopy.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCMixedConeLongExact",
+        "qualified_name": "CodexAIGC.MixedHodge.NormalizedRationalMixedHodgeComplex.mixedConeSplitCohomologyConnecting_eq_snake",
+        "source_line": 10,
+        "source_sha256": "84fa39a219b430d2f1d24405662a03722c8202fd54cc2f2415cdd055af2ddaf3",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCMixedConeLongExact.lean"
+      },
+      {
+        "module": "CodexAIGCMixedConeLongExact",
+        "qualified_name": "CodexAIGC.MixedHodge.NormalizedRationalMixedHodgeComplex.mixedConeCohomology_exact_left",
+        "source_line": 36,
+        "source_sha256": "84fa39a219b430d2f1d24405662a03722c8202fd54cc2f2415cdd055af2ddaf3",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCMixedConeLongExact.lean"
+      },
+      {
+        "module": "CodexAIGCMixedConeLongExact",
+        "qualified_name": "CodexAIGC.MixedHodge.NormalizedRationalMixedHodgeComplex.mixedConeCohomology_exact_right",
+        "source_line": 48,
+        "source_sha256": "84fa39a219b430d2f1d24405662a03722c8202fd54cc2f2415cdd055af2ddaf3",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCMixedConeLongExact.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCMixedConeProjection",
+        "qualified_name": "CodexAIGC.MixedHodge.NormalizedRationalMixedHodgeComplex.mixedConeCohomology_exact_middle",
+        "source_line": 68,
+        "source_sha256": "1f6ae6ebccdf9846cc27a7674ecc6dd93e831ff6403b6ae372bd3a12aa5e163f",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "src/CodexAIGCMixedConeProjection.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCone",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Cone.p3_22_cone_quasiIso",
+        "source_line": 15,
+        "source_sha256": "3ad174a6958c4f36b38a8a8b0459e735d66652263089e894dee3895a52355db5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCone.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.22",
+    "step": "3.22.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCone",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Cone.p3_22_cone_inclusion_square",
+        "source_line": 19,
+        "source_sha256": "3ad174a6958c4f36b38a8a8b0459e735d66652263089e894dee3895a52355db5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCone.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.29",
+    "step": "3.29.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05JacobianGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.jacobianVectorProjection",
+        "source_line": 35,
+        "source_sha256": "caef042c43efab855daa4b3c9121ba0be55ada0d236f6e2eace2712cbcddf728",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05JacobianGeometry.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05JacobianGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.projectedJacobianLattice_discrete",
+        "source_line": 95,
+        "source_sha256": "caef042c43efab855daa4b3c9121ba0be55ada0d236f6e2eace2712cbcddf728",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05JacobianGeometry.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05JacobianGeometry",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.lemma_3_29",
+        "source_line": 103,
+        "source_sha256": "caef042c43efab855daa4b3c9121ba0be55ada0d236f6e2eace2712cbcddf728",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05JacobianGeometry.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.29",
+    "step": "3.29.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofJacobian",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Jacobian.p3_29_hodge_conjugate_disjoint",
+        "source_line": 35,
+        "source_sha256": "6d591751164fffdab333a801df93b16b5e0391f6365a8fa555cf455437fd89a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofJacobian.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.29",
+    "step": "3.29.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofJacobian",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Jacobian.p3_29_real_projection_injective",
+        "source_line": 42,
+        "source_sha256": "6d591751164fffdab333a801df93b16b5e0391f6365a8fa555cf455437fd89a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofJacobian.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.29",
+    "step": "3.29.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofJacobian",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Jacobian.p3_29_real_projection_closedEmbedding",
+        "source_line": 46,
+        "source_sha256": "6d591751164fffdab333a801df93b16b5e0391f6365a8fa555cf455437fd89a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofJacobian.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.29",
+    "step": "3.29.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofJacobian",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Jacobian.p3_29_real_lattice",
+        "source_line": 50,
+        "source_sha256": "6d591751164fffdab333a801df93b16b5e0391f6365a8fa555cf455437fd89a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofJacobian.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.29",
+    "step": "3.29.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofJacobian",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Jacobian.p3_29_projected_lattice",
+        "source_line": 54,
+        "source_sha256": "6d591751164fffdab333a801df93b16b5e0391f6365a8fa555cf455437fd89a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofJacobian.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.CarlsonSections",
+        "source_line": 103,
+        "source_sha256": "19756eb1ebc2512af2555856b0770ef5a619bf4012ca8eaf1d49a39efe20fe66",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.carlsonDenominator",
+        "source_line": 79,
+        "source_sha256": "19756eb1ebc2512af2555856b0770ef5a619bf4012ca8eaf1d49a39efe20fe66",
+        "is_proposition": false,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.weightSplitExtOne",
+        "source_line": 129,
+        "source_sha256": "19756eb1ebc2512af2555856b0770ef5a619bf4012ca8eaf1d49a39efe20fe66",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_difference",
+        "source_line": 17,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.difference_equation",
+        "source_line": 24,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_change_sections",
+        "source_line": 33,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_invariant_independent",
+        "source_line": 38,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P06",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_extension_isomorphism",
+        "source_line": 41,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P07",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_shear_add",
+        "source_line": 56,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P08",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_complex_splitting",
+        "source_line": 60,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P09",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_transition",
+        "source_line": 75,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P10",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_graph",
+        "source_line": 95,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P11",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_zero_iff_split",
+        "source_line": 99,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.31",
+    "step": "3.31.P12",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_31_baer_add",
+        "source_line": 102,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.32",
+    "step": "3.32.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_32_weighted_Hom_lift",
+        "source_line": 107,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.32",
+    "step": "3.32.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_32_quotient_surjective",
+        "source_line": 111,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.32",
+    "step": "3.32.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofCarlson",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Carlson.p3_32_full_Ext_route",
+        "source_line": 117,
+        "source_sha256": "cd521ad4d5ea2ef79d5c7689e1b3f326063e753dbccca38666aec053067133a5",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofCarlson.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.33",
+    "step": "3.33.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.remark_3_33_negativeWeights",
+        "source_line": 240,
+        "source_sha256": "19756eb1ebc2512af2555856b0770ef5a619bf4012ca8eaf1d49a39efe20fe66",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05CarlsonStatements.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.36",
+    "step": "3.36.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.marking_weight_step",
+        "source_line": 62,
+        "source_sha256": "25144f9cf914b2c50c8b8e6ef288d8a945e975e79be6373cd6764e124997a4eb",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.marking_hodge_step",
+        "source_line": 68,
+        "source_sha256": "25144f9cf914b2c50c8b8e6ef288d8a945e975e79be6373cd6764e124997a4eb",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.dec_marking_weight_step",
+        "source_line": 75,
+        "source_sha256": "25144f9cf914b2c50c8b8e6ef288d8a945e975e79be6373cd6764e124997a4eb",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.marking_realization",
+        "source_line": 167,
+        "source_sha256": "25144f9cf914b2c50c8b8e6ef288d8a945e975e79be6373cd6764e124997a4eb",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05MarkingStatements.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.37",
+    "step": "3.37.P01",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofAbsolute",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Absolute.p3_37_difference_not_surjective",
+        "source_line": 20,
+        "source_sha256": "37c50f0ed5b6db92342fc88b1ec165e6177ec9879620b7a29d3013942ddafcac",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofAbsolute.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.37",
+    "step": "3.37.P02",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofAbsolute",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Absolute.p3_37_difference_kernel",
+        "source_line": 26,
+        "source_sha256": "37c50f0ed5b6db92342fc88b1ec165e6177ec9879620b7a29d3013942ddafcac",
+        "is_proposition": true,
+        "depends_on_sorryAx": false,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofAbsolute.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.37",
+    "step": "3.37.P03",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03ProofAbsolute",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.ProofStatements.Ch03.Absolute.p3_37_underived_Hom",
+        "source_line": 64,
+        "source_sha256": "37c50f0ed5b6db92342fc88b1ec165e6177ec9879620b7a29d3013942ddafcac",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/proofs/CodexAIGCPetersSteenbrinkCh03ProofAbsolute.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.37",
+    "step": "3.37.P04",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05AbsoluteStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.NormalizedAbsoluteTent.delta",
+        "source_line": 129,
+        "source_sha256": "a8289822dff3af9ca090654a9760dcc64430569f0475f34ae4d3e71d6c23d6da",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05AbsoluteStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05AbsoluteStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.NormalizedAbsoluteTent.absoluteHodgeComplex",
+        "source_line": 146,
+        "source_sha256": "a8289822dff3af9ca090654a9760dcc64430569f0475f34ae4d3e71d6c23d6da",
+        "is_proposition": false,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05AbsoluteStatements.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05AbsoluteStatements",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.NormalizedAbsoluteTent.absoluteComplex_independent",
+        "source_line": 148,
+        "source_sha256": "a8289822dff3af9ca090654a9760dcc64430569f0475f34ae4d3e71d6c23d6da",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05AbsoluteStatements.lean"
+      }
+    ]
+  },
+  {
+    "number": "3.37",
+    "step": "3.37.P05",
+    "anchors": [
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.exists_windowTriangle",
+        "source_line": 59,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.exists_postnikovSpectralObject",
+        "source_line": 101,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.hyperExt_secondPage",
+        "source_line": 105,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.hyperExt_converges",
+        "source_line": 134,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.postnikov_twoEdges",
+        "source_line": 152,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.absolute_hyperExt_spectralSequence",
+        "source_line": 206,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      },
+      {
+        "module": "CodexAIGCPetersSteenbrinkCh03Sec05HyperExt",
+        "qualified_name": "CodexAIGC.MixedHodge.PetersSteenbrink.Sec03_05.HyperExt.marked_hyperExt",
+        "source_line": 213,
+        "source_sha256": "b04229704fe5d2250f6c19a3d97822f451613811092a3e0c63d488c4339765a9",
+        "is_proposition": true,
+        "depends_on_sorryAx": true,
+        "path": "snapshots/ch23/CodexAIGCPetersSteenbrinkCh03Sec05HyperExt.lean"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "archive": "CodexAIGC.peters-steenbrink-mixed-hodge.MergedLatest.20261201.tar.xz",
+  "archive_sha256": "ff61d44a3a6291d8ded8b4a14bf25c397f13f75f14b7ca6e5068799a65dd4e30",
+  "proof_snapshot": "PetersSteenbrink_Ch02-03_Proof_Statements_20261123_172419",
+  "proof_checksums_sha256": "4eb9a09592b06af6e225b9d46ef307e93e08196171bf08b4cfe797e457d952f2",
+  "unique_sources": 3663,
+  "source_lines": 353556,
+  "module_counts": {
+    "main": 2321,
+    "ch23": 1591,
+    "proofs": 1629,
+    "ch04": 1822,
+    "ch01": 296,
+    "ch05": 983,
+    "extra": 133
+  },
+  "lean": "4.31.0",
+  "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "new_lean_build": false
+}
